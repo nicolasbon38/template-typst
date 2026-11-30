@@ -15,3 +15,8 @@
 )
 
 #title-slide()
+
+
+= From Fermat to Lenstra: the number field sieve
+
+#include "slides/gnfs/01_squares.typ"

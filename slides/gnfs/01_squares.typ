@@ -88,25 +88,86 @@
 
 
 #slide(title: "Quadratic to Algebraic", self=> {
+  set math.frac(style:"horizontal")
+
   [Let $f in ZZ[X]$ a polynomial of degree $d$, of algebraic root $theta$.]
 
-  // $
-  //   ZZ[theta] tilde.equiv ZZ[X]/f
-  // $
+  $
+    ZZ[theta] tilde.equiv ZZ[X]/f
+  $
 
   [Using $m$ a root of $f$ mod $N$, there exists a ring homomorphism:]
 
   $
-    phi &: ZZ[theta] &-> ZZ_N\
-    & P(theta) &mapsto P(m)
+    phi &: ZZ[theta] -> ZZ_N\
+    & P(theta) mapsto P(m)
   $
+})
 
-  propertybox([], [
-    If $P$ is a square in $ZZ[theta]$ ($P = u^2$), then $phi(P) = P(m)$ is a square in $ZZ_N$ (say, $P(m) = v^2$):
+
+#slide(title: "Quadratic to Algebraic", self => {
+  propertybox([Construction of a quadratic relation], [
+    If $P$ is a square in $ZZ[theta]$ ($P = gamma^2$), then $phi(P) = P(m)$ is a square in $ZZ_N$ (say, $P(m) = v^2$):
     $
-      phi(P) &= phi(u^2) = phi(u)^2 mod N
+      phi(P) &= phi(gamma^2) = phi(gamma)^2 mod N
     $
-    So, $phi(u)^2 equiv v^2 mod N$
+    So, with $u = phi(gamma)$, $bold(u^2 equiv v^2 mod N)$
   ])
+})
+
+
+#slide(title: [Algebraic Hurdles], self => {
+  set align(left)
+  [
+   - Unique factorization may not exist in $ZZ[theta]$ #emoji.arrow.r.filled but it exists for *ideals*
+   - Smoothness does not have any sense for the ideals #emoji.arrow.r.filled we map to the *norm* of the ideal.
+   - In practice we use a *second* polynomial $g$ of degree one for the right side of the equation.
+  ]
+})
+
+
+
+#slide(title: [GNFS in practice], self =>{
+  set align(left)
+  set math.frac(style:"horizontal")
+  [Works in five steps:]
+  v(1em)
+  [
+    / Polynomial selection: Choose the polynomials $f$ and $g$.
+    / Sieving: Collect as many pairs (a, b) such that
+      - $a - b theta_f$ is smooth in $ZZ[X]/f$ #emoji.arrow.r.filled $b^d F(a / b)$ is smooth in $ZZ$ *AND*
+      - $a - b theta_g$ is smooth in $ZZ[X]/g$ #emoji.arrow.r.filled $b G(a / b)$ is smooth in $ZZ$.
+    / Filtering: Remove useless pairs: duplicates, singletons, ...
+    / Linear algebra: Find a subset of relations that produces a quadratic relation.
+    / Square root: Compute the prime factors.
+  ]
+})
+
+
+#slide(title: [What exactly is hard in this?], self => {
+
+  table(
+    columns:(auto, auto, auto),
+    inset:10pt,
+    align: horizon,
+    table.header(
+      [], [*Cost*], [*Parallelizability*]
+    ),
+    [*Polyselect*],
+    emoji.face.concern,
+    emoji.face.beam,
+    [*Sieving*],
+    emoji.face.shock,
+    emoji.face.beam,
+    [*Filtering*],
+    emoji.face.smile,
+    emoji.beach.umbrella,
+    [*Linear Algebra*],
+    emoji.face.concern,
+    emoji.face.shock,
+    [*Square Root*],
+    emoji.face.beam,
+    emoji.beach.umbrella,
+  )
 
 })
