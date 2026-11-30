@@ -1,0 +1,17 @@
+timestamp,bits,decimal_digits,description
+1991-04-01 12:00,330,100,RSA 100 Arjen K. Lenstra
+1992-04-14 12:00,364,110,"RSA 110 Arjen K. Lenstra, M. S. Manasse"
+1993-07-09 12:00,397,120,RSA 120 T. Denny et al.
+1994-04-26 12:00,426,129,RSA 129 Arjen K. Lenstra et al.
+1996-04-10 12:00,430,130,RSA 130 Arjen K. Lenstra et al.
+1999-02-02 12:00,463,140,RSA 140 Herman te Riele et al.
+1999-08-22 12:00,512,155,RSA 155 Herman te Riele et al.
+2002-01-01 12:00,524,158,
+2003-04-01 12:00,530,160,"RSA 160 Jens Franke et al., University of Bonn"
+2003-12-03 12:00,576,174,"RSA 576 (bits) J. Franke, T. Kleinjung, P. Montgomery, H. te Riele, F. Bahr, D. Leclair, Paul Leyland, R. Wackerbarth https://members.loria.fr/PZimmermann/records/rsa576"
+2005-05-09 12:00,663,200,"RSA 200 Jens Franke et al., University of Bonn"
+2009-12-12 12:00,768,232,RSA 768 (bits) http://eprint.iacr.org/2010/006.pdf
+2019-12-02 13:53,795,240,Boudot Gaudry Guillevic Heninger Thome Zimmermann
+2020-02-28 11:00,829,250,Boudot Gaudry Guillevic Heninger Thome Zimmermann
+2026-09-03 11:00,864,260,Lu
+2026-09-20 15:31,896,270,Weis
