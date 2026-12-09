@@ -13,5 +13,5 @@
 
   v(1em)
 
-  [However, this is very theoretical. In practice, vanilla GNFS runs in time $alpha=1/3, c=root(3, 64/9)$ but lots of improvement happened since then.]
+  [However, this is very theoretical. In practice, GNFS is estimated to run in time $alpha=1/3, c=root(3, 64/9) approx 1.923$ (but not deterministically).]
 })

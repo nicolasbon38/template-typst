@@ -1,7 +1,6 @@
 #import "@preview/touying:0.7.4": *
 #import "theme/touying/theme-crx.typ": crx-theme, slide, title-slide
-
-
+#import "theme/boxes.typ": alertbox
 
 #show: crx-theme.with(
   config-info(
@@ -16,22 +15,22 @@
 
 #title-slide()
 
-#include "slides/intro/01_records_so_far.typ"
+#include "slides/01_intro/01_records_so_far.typ"
 
 = From Fermat to Lenstra: the Number Field Sieve (NFS)
 
-#include "slides/gnfs/01_warm_up.typ"
-#include "slides/gnfs/02_modular_is_better.typ"
-#include "slides/gnfs/03_enter_sieving.typ"
-#include "slides/gnfs/04_smooth_numbers.typ"
-#include "slides/gnfs/05_exponent_parity.typ"
-#include "slides/gnfs/06_linear_algebra.typ"
-#include "slides/gnfs/07_quadratic_to_algebraic.typ"
-#include "slides/gnfs/08_quadratic_relation.typ"
-#include "slides/gnfs/09_algebraic_hurdles.typ"
-#include "slides/gnfs/10_gnfs_in_practice.typ"
-#include "slides/gnfs/11_gnfs_cost_and_parallelism.typ"
-#include "slides/gnfs/12_complexity.typ"
+#include "slides/02_gnfs/01_warm_up.typ"
+#include "slides/02_gnfs/02_modular_is_better.typ"
+#include "slides/02_gnfs/03_enter_sieving.typ"
+#include "slides/02_gnfs/04_smooth_numbers.typ"
+#include "slides/02_gnfs/05_exponent_parity.typ"
+#include "slides/02_gnfs/06_linear_algebra.typ"
+#include "slides/02_gnfs/07_quadratic_to_algebraic.typ"
+#include "slides/02_gnfs/08_quadratic_relation.typ"
+#include "slides/02_gnfs/09_algebraic_hurdles.typ"
+#include "slides/02_gnfs/10_gnfs_in_practice.typ"
+#include "slides/02_gnfs/11_gnfs_cost_and_parallelism.typ"
+#include "slides/02_gnfs/12_complexity.typ"
 
 
 
@@ -43,12 +42,24 @@
 // - crible (facile)
 // - filtrage (w/ shrinking factor)
 
-== Forge a good representative polynomial pair
 
-#include "slides/estimator/01_polynoimal_quality.typ"
+== Estimating the properties of a good polynomial pair
+#include "slides/03_estimator/01_estimation_polynomial/01_polynomial_quality.typ"
+#include "slides/03_estimator/01_estimation_polynomial/02_skewness.typ"
+#include "slides/03_estimator/01_estimation_polynomial/03_skewness_and_lognorm.typ"
+#include "slides/03_estimator/01_estimation_polynomial/04_polyselect.typ"
+#include "slides/03_estimator/01_estimation_polynomial/05_evt.typ"
+#include "slides/03_estimator/01_estimation_polynomial/06_estimation_alpha.typ"
+
+== Forging a good pair
+
+#include "slides/03_estimator/02_forging_polynomial/01_outline.typ"
+#include "slides/03_estimator/02_forging_polynomial/02_algorithm.typ"
 
 
-== Run a reduced GNFS
+== Run a reduced sieving with our artificial pair
 
+#include "slides/03_estimator/03_sieving/01_latice_sieving.typ"
+#include "slides/03_estimator/03_sieving/02_reduced_sieving.typ"
 
 = Experimental Results

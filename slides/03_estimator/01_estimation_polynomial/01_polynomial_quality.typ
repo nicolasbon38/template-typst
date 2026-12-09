@@ -1,8 +1,8 @@
-#import "../../theme/touying/theme-crx.typ": slide
-#import "../../theme/boxes.typ": propertybox
+#import "../../../theme/touying/theme-crx.typ": slide
+#import "../../../theme/boxes.typ": propertybox
 
 #slide(title:[How to tell "how good" a polynomial pair is?], self => {
-  ["Good" pair = produces many smooth relations]
+  [A "good" pair is a pair that produces many smooth relations]
 
   propertybox([Size property], [Good polynomials $f$ have small norm])
 
