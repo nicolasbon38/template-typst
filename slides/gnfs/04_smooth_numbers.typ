@@ -2,7 +2,7 @@
 
 #slide(title: "Smooth numbers", {
 
-  [A number $x$ is *B-smooth* if all its prime factors are smaller than $B$.]
+  [A number $x$ is *$B$-smooth* if all its prime factors are smaller than $B$.]
 
   v(2em)
 

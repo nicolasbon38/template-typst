@@ -1,6 +1,9 @@
 #import "../../theme/touying/theme-crx.typ": slide
+#import "@preview/touying:0.7.4": utils
 
 #slide(title: [What exactly is hard in this?], self => {
+  let uncover = utils.uncover.with(self: self)
+
   table(
     columns:(auto, auto, auto),
     inset:10pt,
@@ -9,19 +12,19 @@
       [], [*Cost*], [*Parallelizability*]
     ),
     [*Polyselect*],
-    emoji.face.concern,
-    emoji.face.beam,
+    uncover("3-", emoji.face.concern),
+    uncover("5-", emoji.face.beam),
     [*Sieving*],
-    emoji.face.shock,
-    emoji.face.beam,
+    uncover("4-", emoji.face.shock),
+    uncover("6-", emoji.face.beam),
     [*Filtering*],
-    emoji.face.smile,
-    emoji.beach.umbrella,
+    uncover("2-", emoji.face.smile),
+    uncover("5-", emoji.beach.umbrella),
     [*Linear Algebra*],
-    emoji.face.concern,
-    emoji.face.shock,
+    uncover("3-", emoji.face.concern),
+    uncover("5-", emoji.face.shock),
     [*Square Root*],
-    emoji.face.beam,
-    emoji.beach.umbrella,
+    uncover("2-", emoji.face.beam),
+    uncover("5-", emoji.beach.umbrella),
   )
 })

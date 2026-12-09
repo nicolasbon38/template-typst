@@ -1,7 +1,7 @@
 #import "../../theme/touying/theme-crx.typ": slide
 #import "@preview/lilaq:0.6.0" as lq
 
-#slide(title: [The records so far], self => {
+#slide(title: [The factoring records so far], self => {
   let records = csv("../../assets/data/records_data.csv").slice(1)
     .sorted(key: row => row.at(0))
   let dates = records.map(row => {

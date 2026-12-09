@@ -18,7 +18,7 @@
 
 #include "slides/intro/01_records_so_far.typ"
 
-= From Fermat to Lenstra: the number field sieve
+= From Fermat to Lenstra: the Number Field Sieve (NFS)
 
 #include "slides/gnfs/01_warm_up.typ"
 #include "slides/gnfs/02_modular_is_better.typ"
@@ -44,6 +44,9 @@
 // - filtrage (w/ shrinking factor)
 
 == Forge a good representative polynomial pair
+
+#include "slides/estimator/01_polynoimal_quality.typ"
+
 
 == Run a reduced GNFS
 

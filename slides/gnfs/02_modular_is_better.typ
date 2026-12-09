@@ -1,7 +1,7 @@
 #import "../../theme/touying/theme-crx.typ": slide
 #import "../../theme/boxes.typ": propertybox
 
-#slide(title: [Modular is better], self => {
+#slide(title: [Improvement using modular arithmetic], self => {
   [If you find $(a, b)$ such that:]
 
   $ a^2 - b^2 equiv 0 mod N $
