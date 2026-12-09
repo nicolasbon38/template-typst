@@ -84,7 +84,7 @@
 )
 
 
-#let new-section-slide(body) = touying-slide-wrapper(self => {
+#let divider-slide(level, label, body) = touying-slide-wrapper(self => {
   self = utils.merge-dicts(
     self,
     config-common(freeze-slide-counter: true),
@@ -99,26 +99,30 @@
     set text(font: "JetBrains Mono")
 
     context {
-      let current-heading = utils.current-heading(level: 1)
-      let number = utils.display-current-heading-number(level: 1)
-      let title = utils.display-current-heading(
-        level: 1,
-        numbered: false,
-      )
+      let current-heading = utils.current-heading(level: level)
 
       align(left + horizon)[
-        #if current-heading.numbering != none [
+        #if level == 2 [
+          #text(size: 15pt, fill: self.colors.primary-light,
+            utils.display-current-heading(level: 1, numbered: false),
+          )
+          #v(4mm)
+        ]
+
+        #if current-heading != none and current-heading.numbering != none [
           #text(
             size: 34pt,
             weight: "bold",
             fill: self.colors.primary,
-            [Part #number:],
+            [#label #utils.display-current-heading-number(level: level):],
           )
 
           #v(8mm)
         ]
 
-        #text(size: 19pt, fill: primary-light, title)
+        #text(size: 19pt, fill: self.colors.primary-light,
+          utils.display-current-heading(level: level, numbered: false),
+        )
 
         #v(5mm)
 
@@ -138,43 +142,8 @@
 
 
 
-#let new-subsection-slide(body) = touying-slide-wrapper(self => {
-  self = utils.merge-dicts(
-    self,
-    config-common(freeze-slide-counter: true),
-    config-page(
-      numbering: none,
-      footer: none,
-      fill: self.colors.primary-darkest.transparentize(10%),
-    ),
-  )
-
-  touying-slide(self: self, {
-    let section-title = text(fill: self.colors.primary, utils.display-current-heading(
-      level:1,
-      numbered: false,
-    ))
-    let subsection-title = text(fill:primary-light, utils.display-current-heading(
-      level:2,
-      numbered: false,
-    ))
-
-
-    let horizon-bar = align(center)[
-      #line(length: 50%, stroke:self.colors.primary + 5pt)
-    ]
-
-    align(left + horizon)[
-      #section-title
-      #v(8mm)
-      #subsection-title
-      #v(5mm)
-      #horizon-bar
-    ]
-
-    body
-  })
-})
+#let new-section-slide = divider-slide.with(1, "Part")
+#let new-subsection-slide = divider-slide.with(2, "Section")
 
 
 // Registration of the theme with some defaults to be applied to all slides
