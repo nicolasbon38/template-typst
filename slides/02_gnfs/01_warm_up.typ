@@ -3,10 +3,10 @@
 #import "@preview/touying:0.7.4": uncover
 
 
-#slide(title: [Warm-up], self => {
+#slide(title: [Pour commencer], self => {
 
 
-  questionbox([What are the prime factors of 8051?])
+  questionbox([Quels sont les facteurs premiers de 8051 ?])
 
   uncover("2-")[$ 8051 &= 8100 - 49\
     &= 90^2 - 7^2\
@@ -14,5 +14,5 @@
     &= 83 times 97
   $]
 
-  uncover("2-")[#propertybox("Fermat's trick", [A difference of squares *always* gives a factorization])]
+  uncover("2-")[#propertybox("Astuce de Fermat", [Une différence de carrés donne *toujours* une factorisation])]
 })

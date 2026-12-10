@@ -1,7 +1,7 @@
 #import "../../../theme/touying/theme-crx.typ": slide
 #import "@preview/cetz:0.5.3"
 
-#slide(title: [How skewness lowers the lognorm], repeat: 2, self => {
+#slide(title: [Comment l’allongement réduit la lognorme], repeat: 2, self => {
   let accent = self.colors.primary-dark
   let show-profile = self.subslide >= 2
   let chart = cetz.canvas({
@@ -23,7 +23,7 @@
 
     line((0, 0), (9.1, 0), stroke: 0.8pt + accent)
     line((0, 0), (0, 4.65), stroke: 0.8pt + accent)
-    content((0, 4.88), [Log magnitude], anchor: "west")
+    content((0, 4.88), [Logarithme de la valeur absolue], anchor: "west")
 
 
     if show-profile {
@@ -32,22 +32,22 @@
         (positions.last(), heights.last()),
         stroke: (paint: accent, thickness: 1.2pt, dash: "dashed"),
       )
-      content((5.5, 3.85), [Slope $-log s$])
+      content((5.5, 3.85), [Pente $-log s$])
     }
   })
 
   block(width: 86%)[
     #set text(size: 20pt)
     #v(0.7em)
-    #if show-profile [*Original coefficients:* low-degree coefficients are larger.] else [
-      *Target after skewing:* balance the effective coefficients.
+    #if show-profile [*Coefficients initiaux* : les coefficients de bas degré sont plus grands.] else [
+      *Objectif après allongement* : équilibrer les coefficients effectifs.
     ]
 
     #v(0.45em)
     #chart
     #v(0.45em)
 
-    Skewing gives higher degrees more weight. This can lower the lognorm
-    *while keeping the sieving area constant*.
+    L’allongement donne plus de poids aux termes de haut degré et peut réduire la lognorme
+    *à aire de criblage constante*.
   ]
 })

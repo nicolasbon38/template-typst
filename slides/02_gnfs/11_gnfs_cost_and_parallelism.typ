@@ -2,7 +2,7 @@
 #import "@preview/touying:0.7.4": utils
 #import "10_gnfs_in_practice.typ": gnfs-pipeline
 
-#slide(title: [What exactly is hard in this?], repeat: 7, self => {
+#slide(title: [Quelles sont les étapes difficiles ?], repeat: 7, self => {
   let uncover = utils.uncover.with(self: self)
   set align(top + center)
   set text(size: 21pt)
@@ -13,21 +13,21 @@
     inset: (x: 10pt, y: 6pt),
     align: horizon,
     table.header(
-      [], [*Cost*], [*Parallelizability*]
+      [], [*Coût*], [*Parallélisation*]
     ),
-    [*Polyselect*],
+    [*Sélection polynomiale*],
     uncover("3-", emoji.face.concern),
     uncover("6-", emoji.face.beam),
-    [*Sieving*],
+    [*Criblage*],
     uncover("4-", emoji.face.shock),
     uncover("6-", emoji.face.beam),
-    [*Filtering*],
+    [*Filtrage*],
     uncover("2-", emoji.face.smile),
     uncover("5-", emoji.beach.umbrella),
-    [*Linear Algebra*],
+    [*Algèbre linéaire*],
     uncover("3-", emoji.face.concern),
     uncover("7-", emoji.face.concern),
-    [*Square Root*],
+    [*Racine carrée*],
     uncover("2-", emoji.face.beam),
     uncover("5-", emoji.beach.umbrella),
   )

@@ -3,7 +3,7 @@
 #import "@preview/cetz:0.5.3"
 #import "../../../theme/boxes.typ": alertbox
 
-#slide(title: [Lattice sieving with special-$q$], self => {
+#slide(title: [Criblage par réseaux avec un $q$ spécial], self => {
   let spacing = 14pt
   let width = 12
   let height = 8
@@ -39,27 +39,27 @@
 
   block(width: 92%)[
     #set text(size: 20pt)
-    Each choice of $q$ and a root $r$ modulo $q$ defines a separate sieving job.
+    Chaque choix de $q$ et d’une racine $r$ modulo $q$ définit une tâche de criblage distincte.
 
     #grid(
       columns: (1fr, 1fr, 1fr),
       column-gutter: 0.7em,
       row-gutter: 0.35em,
       align: center,
-      [*Full sieving region*],
-      [*Job A* $q = 5$, $r = 2$],
-      [*Job B* $q = 7$, $r = 3$],
+      [*Zone de criblage complète*],
+      [*Tâche A* $q = 5$, $r = 2$],
+      [*Tâche B* $q = 7$, $r = 3$],
       sieve-region(),
       sieve-region(special-q: 5, root: 2, color: self.colors.primary),
       sieve-region(special-q: 7, root: 3, color: self.colors.tertiary),
-      [All candidate pairs $(a,b)$],
+      [Tous les couples candidats $(a,b)$],
       [$a equiv 2b quad (mod 5)$],
       [$a equiv 3b quad (mod 7)$],
     )
 
 
     #set align(left)
-    - Each job visits only its highlighted sublattice.
-    - Guarantee that $F(a, b)$ is divisible by $q$. With a large $q$ this increases its chances to be smooth.
+    - Chaque tâche parcourt uniquement le sous-réseau mis en évidence.
+    - La divisibilité de $F(a, b)$ par $q$ est garantie. Un grand $q$ augmente ses chances d’être friable.
   ]
 })

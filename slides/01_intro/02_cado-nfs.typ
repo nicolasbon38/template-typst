@@ -2,11 +2,11 @@
 #import "../../theme/boxes.typ": propertybox
 #import "../../macros.typ": *
 
-#slide(title: [Reference tool for factoring], self => {
+#slide(title: [Outil de référence pour la factorisation], self => {
 
   propertybox([#cado], [#link("https://gitlab.com/cado-nfs/cado-nfs")])
 
   v(2em)
 
-  [Project (mostly) made in LORIA (Nancy, France)]
+  [Projet développé en grande partie au LORIA (Nancy, France)]
 })

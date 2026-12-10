@@ -2,19 +2,19 @@
 #import "../../../theme/boxes.typ": propertybox, alertbox
 
 
-#slide(title: [Reduced Sieving], self => {
+#slide(title: [Criblage réduit], self => {
 
-  propertybox([Algorithm], [
+  propertybox([Algorithme], [
     #set align(left)
-    We run the sieving algorithm on a subset of special-$q$ values and measure the following.
-    - Average yield per special-$q$
-    - Average sieving time per special-$q$
+    On lance le criblage sur un sous-ensemble des $q$ spéciaux et on mesure deux quantités.
+    - Rendement moyen par $q$ spécial
+    - Temps moyen de criblage par $q$ spécial
   ])
 
   v(2em)
 
   alertbox([
-    *Scaling proportionally gives the expected sieving time.*
+    *On obtient le temps de criblage attendu par extrapolation proportionnelle.*
   ])
 
 })

@@ -1,22 +1,22 @@
 #import "../../../theme/touying/theme-crx.typ": slide
 #import "../../../theme/boxes.typ": propertybox
 
-#slide(title:[What makes a polynomial pair good?], self => {
-  [A good pair produces many smooth relations.]
+#slide(title:[Qu’est-ce qu’une bonne paire de polynômes ?], self => {
+  [Une bonne paire produit de nombreuses relations friables.]
 
-  propertybox([Size property], [Good polynomials $f$ have small norms.])
+  propertybox([Taille des normes], [Les bons polynômes $f$ donnent des normes petites.])
 
-  propertybox([Root property], [Good polynomials $f$ have many roots modulo small primes $p$.])
+  propertybox([Propriété des racines], [Les bons polynômes $f$ ont de nombreuses racines modulo les petits premiers $p$.])
 })
 
 
 
 
-#slide(title:[Two metrics to minimize], self => {
-  propertybox([Lognorm], [$ L(f) = min_(s in RR^+)(1/2 log(integral_(cal(A)) F^2(x sqrt(s), y / sqrt(s)) dif x dif y)) $])
+#slide(title:[Deux mesures à minimiser], self => {
+  propertybox([Lognorme], [$ L(f) = min_(s in RR^+)(1/2 log(integral_(cal(A)) F^2(x sqrt(s), y / sqrt(s)) dif x dif y)) $])
 
-  [$s$ is called the _skewness_ of the polynomial.]
+  [On appelle $s$ le _rapport d’allongement_ du polynôme.]
 
-  propertybox([$alpha$-value], [$ alpha(f) = sum_(p op("prime"))^(infinity) (1 / (p-1) - frac(p q_p, p^2-1)) log p $ where $q_p$ is the number of roots of $f$ modulo $p$.])
+  propertybox([Valeur de $alpha$], [$ alpha(f) = sum_(p op("premier"))^(infinity) (1 / (p-1) - frac(p q_p, p^2-1)) log p $ où $q_p$ est le nombre de racines de $f$ modulo $p$.])
 
 })

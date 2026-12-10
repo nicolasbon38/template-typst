@@ -27,22 +27,22 @@
 
 #slide(title: [], repeat: 3, self => {
   algorithm-steps(self, 1, (
-    ([Forging of high-degree coefficients of $fgen$], [Average the output of the reduced polyselect run.], [Outputs $a_d, a_(d-1), a_(d-2)$]),
-    ([Target root counts], [Map $alpha$ to a target count $q_p$ for each small prime $p$. ], [Outputs $(q_2, q_3, q_5, dots)$]),
-    ([Low-degree coefficients], [
-      Choose them modulo each $p$ to meet $q_p$ while respecting the high-degree coefficients modulo $p$.
-    ], [Outputs $(a_0 mod p, a_1 mod p, a_2 mod p, dots)$ for each $p$]),
+    ([Construction des coefficients de haut degré de $fgen$], [Moyenner les résultats d’une sélection polynomiale réduite.], [Résultat $a_d, a_(d-1), a_(d-2)$]),
+    ([Nombres cibles de racines], [Associer à $alpha$ un nombre cible $q_p$ pour chaque petit premier $p$. ], [Résultat $(q_2, q_3, q_5, dots)$]),
+    ([Coefficients de bas degré], [
+      Les choisir modulo chaque $p$ pour obtenir $q_p$ racines, en respectant les coefficients de haut degré modulo $p$.
+    ], [Résultat $(a_0 mod p, a_1 mod p, a_2 mod p, dots)$ pour chaque $p$]),
   ))
 })
 
 #slide(title: [], repeat: 3, self => {
   algorithm-steps(self, 4, (
-    ([Reconstruct with CRT], [Combine the coefficients modulo the small primes using the Chinese remainder theorem.], [Outputs $(a_0 mod overline(P), a_1 mod overline(P), a_2 mod overline(P), dots)$ with $overline(P) = product_i p_i$]),
-    ([Lift to the target lognorm], [
-      Add multiples of $overline(P)$ and refine the skewness to reach $L$ while preserving $alpha$.
-    ], [Outputs $fgen$]),
-    ([Forge $ggen$], [
-      Choose $ggen$ modulo each small $p$ so that $op("Res")(fgen, ggen)$ has no small prime divisor.
-    ], [Outputs $ggen$]),
+    ([Reconstruction par le théorème chinois], [Combiner les coefficients modulo les petits premiers à l’aide du théorème chinois des restes.], [Résultat $(a_0 mod overline(P), a_1 mod overline(P), a_2 mod overline(P), dots)$ avec $overline(P) = product_i p_i$]),
+    ([Relèvement à la lognorme cible], [
+      Ajouter des multiples de $overline(P)$ et affiner l’allongement pour atteindre $L$ tout en préservant $alpha$.
+    ], [Résultat $fgen$]),
+    ([Construction de $ggen$], [
+      Choisir $ggen$ modulo chaque petit premier $p$ de sorte que $op("Res")(fgen, ggen)$ n’ait aucun petit diviseur premier.
+    ], [Résultat $ggen$]),
   ))
 })

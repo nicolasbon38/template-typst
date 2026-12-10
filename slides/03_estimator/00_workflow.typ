@@ -2,7 +2,7 @@
 #import "../../macros.typ": fgen, ggen
 #import "@preview/cetz:0.5.3"
 
-#slide(title: [RSA Estimator overview], self => {
+#slide(title: [Vue d’ensemble de RSA Estimator], self => {
   set text(size: 12pt, fill: rgb("#222222"))
 
   cetz.canvas(length: 0.48pt, {
@@ -34,15 +34,15 @@
         position((left, top)), position((right, bottom)),
         radius: 12, stroke: stroke, fill: fill,
       )
-      label(((left + right) / 2, (top + bottom) / 2), body)
+      label(((left + right) / 2, (top + bottom) / 2), text(size: 11pt, body))
     }
 
     let arrow(..points) = line(..points.pos().map(position), stroke: wire, mark: (end: ">"))
 
-    frame(100, 70, 672, 314, [Step 1], title-x: 557)
-    frame(740, 121, 950, 255, [Step 2])
-    frame(1018, 124, 1220, 253, [Step 3])
-    frame(1296, 106, 1526, 535, [Step 4])
+    frame(100, 70, 672, 314, [Étape 1], title-x: 557)
+    frame(740, 121, 950, 255, [Étape 2])
+    frame(1018, 124, 1220, 253, [Étape 3])
+    frame(1296, 106, 1526, 535, [Étape 4])
 
     // Polynomial selection, estimation, and generation.
     arrow((255, 413), (255, 222))
@@ -65,15 +65,15 @@
     arrow((1265, 349), (1341, 349))
     arrow((1234, 514), (1341, 487))
 
-    box-node(132, 154, 379, 222, [Reduced polynomial\ selection])
-    box-node(501, 101, 641, 169, [Lognorm\ estimation])
-    box-node(501, 215, 641, 283, [$alpha$-value\ estimation])
-    box-node(771, 152, 919, 224, [Polynomial\ generation])
-    box-node(1050, 154, 1190, 222, [Sieving\ estimation])
-    box-node(1327, 137, 1495, 240, [Fake relation\ generation\ and filtering])
-    box-node(1341, 301, 1481, 399, [Linear\ algebra\ estimation])
-    box-node(1341, 437, 1481, 504, [Time\ estimation])
-    box-node(1333, 566, 1489, 637, [*Estimated\ time*], fill: rgb("#e7fae6"), stroke: none)
+    box-node(132, 154, 379, 222, [Sélection polynomiale\ réduite])
+    box-node(501, 101, 641, 169, [Estimation de\ la lognorme])
+    box-node(501, 215, 641, 283, [Estimation\ de $alpha$])
+    box-node(771, 152, 919, 224, [Génération\ de polynômes])
+    box-node(1050, 154, 1190, 222, [Estimation\ du criblage])
+    box-node(1327, 137, 1495, 240, [Générer et filtrer\ les relations\ artificielles])
+    box-node(1341, 301, 1481, 399, [Coût estimé\ de l’algèbre\ linéaire])
+    box-node(1341, 437, 1481, 504, [Estimation\ du temps])
+    box-node(1333, 566, 1489, 637, [*Temps\ estimé*], fill: rgb("#e7fae6"), stroke: none)
 
     label((438, 136), $cal(S)_"exp"$)
     label((438, 242), $cal(S)_"exp"$)
@@ -84,15 +84,15 @@
     label((1006, 101), $(fgen, ggen)$, angle: 47deg)
     label((1259, 172), $cal(R)$)
     label((1439, 272), $hat(mu), hat(delta)$)
-    label((1073, 349), $hat(t)_"sieving"$)
+    label((1073, 349), $hat(t)_"criblage"$)
 
     label((255, 459), [
-      Bit length $n$ of the target RSA modulus\
-      `Cado-NFS` parameters $cal(P)_"cado"$\
-      `RSA-estimator` parameters $cal(P)_"est"$
+      Taille en bits $n$ du module RSA cible\
+      Paramètres de `Cado-NFS` $cal(P)_"cado"$\
+      Paramètres de `RSA-estimator` $cal(P)_"est"$
     ], fill: input-color)
-    label((908, 443), [Hardware], fill: input-color)
-    label((1201, 349), [Layout\ of threads], fill: input-color)
-    label((1142, 536), [Communication\ cost model], fill: input-color)
+    label((908, 443), [Matériel], fill: input-color)
+    label((1201, 349), [Répartition\ des threads], fill: input-color)
+    label((1142, 536), [Modèle de coût\ des communications], fill: input-color)
   })
 })

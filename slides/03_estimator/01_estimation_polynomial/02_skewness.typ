@@ -2,7 +2,7 @@
 #import "../../../cetz/lattice.typ": lattice
 #import "@preview/cetz:0.5.3"
 
-#slide(title: [Skewness], self => {
+#slide(title: [Rapport d’allongement], self => {
   let spacing = 17pt
   let accent = self.colors.primary-dark
 
@@ -25,7 +25,7 @@
   block(width: 86%)[
     #set text(size: 20pt)
     #v(0.7em)
-    Skewness $s$ is the *width-to-height ratio* of the sieving region.
+    Le rapport d’allongement $s$ est le *rapport largeur sur hauteur* de la zone de criblage.
 
     #v(0.7em)
     #grid(
@@ -33,16 +33,16 @@
       column-gutter: 1em,
       row-gutter: 0.4em,
       align: center,
-      [*Square* $s = 1$],
-      [*Skewed* $s = 4$],
+      [*Carré* $s = 1$],
+      [*Rectangle allongé* $s = 4$],
       sieve-region(6, 6),
       sieve-region(12, 3),
-      [$6 times 6 = 36$ candidate pairs],
-      [$12 times 3 = 36$ candidate pairs],
+      [$6 times 6 = 36$ couples candidats],
+      [$12 times 3 = 36$ couples candidats],
     )
     #v(0.7em)
 
-    If high powers of $b$ dominate (from the low-degree coefficients of $f$), a narrower $b$ range can keep
-    $abs(F(a,b))$ smaller. Widening the $a$ range keeps the area fixed.
+    Si les grandes puissances de $b$ dominent (termes de bas degré de $f$), réduire l’intervalle de $b$ peut diminuer
+    $abs(F(a,b))$. Élargir l’intervalle de $a$ conserve l’aire.
   ]
 })

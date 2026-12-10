@@ -2,24 +2,24 @@
 #import "../../theme/boxes.typ": alertbox
 #import "@preview/touying:0.7.4": utils
 
-#slide(title: [Algebraic Hurdles], repeat: 4, self => {
+#slide(title: [Difficultés algébriques], repeat: 4, self => {
   let uncover = utils.uncover.with(self: self)
   set align(left)
   uncover("1-")[
-   - Unique factorization may fail in $ZZ[theta]$ #emoji.arrow.r.filled *Ideals* factor uniquely.
+   - La factorisation dans $ZZ[theta]$ peut ne pas être unique #emoji.arrow.r.filled elle l’est pour les *idéaux*.
   ]
   uncover("2-")[
-   - To test an ideal for smoothness #emoji.arrow.r.filled use its *norm*.
+   - Pour tester la friabilité d’un idéal #emoji.arrow.r.filled on utilise sa *norme*.
   ]
   uncover("3-")[
-   - In practice, we use a *second* polynomial $g$ of degree 1 for the other side.
+   - En pratique, on utilise un *second* polynôme $g$ de degré 1 pour l’autre côté.
   ]
   set align(center)
   uncover("4-")[
-    #alertbox([In practice, we sieve pairs $(a, b) in ZZ^2$ and check both conditions.
-      - $a-b theta_0$ is smooth in $ZZ[theta_0]$ #emoji.arrow.r.filled $b g(a/b)$ is smooth in $ZZ$
-      - $a-b theta_1$ is smooth in $ZZ[theta_1]$ #emoji.arrow.r.filled $F(a,b)$ is smooth in $ZZ$
+    #alertbox([En pratique, on crible les couples $(a, b) in ZZ^2$ et on vérifie les deux conditions suivantes.
+      - $a-b theta_0$ est friable dans $ZZ[theta_0]$ #emoji.arrow.r.filled $b g(a/b)$ est friable dans $ZZ$
+      - $a-b theta_1$ est friable dans $ZZ[theta_1]$ #emoji.arrow.r.filled $F(a,b)$ est friable dans $ZZ$
     ])
-  #text(weight:"light")[$F(x, y) = y^d f(x/y)$ is the *_homogenization_* of $f$.]
+  #text(weight:"light")[$F(x, y) = y^d f(x/y)$ est l’*_homogénéisé_* de $f$.]
   ]
 })

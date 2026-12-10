@@ -2,15 +2,15 @@
 #import "../../../theme/boxes.typ": alertbox
 
 
-#slide(title: [Filtering], self => {
+#slide(title: [Filtrage], self => {
   block(width: 86%)[
     #align(left)[
-      We run the entire filtering pipeline to generate the matrix.
+      On exécute toutes les étapes du filtrage pour générer la matrice.
 
-      We stop as soon as we hit the target density $delta$.
+      On s’arrête dès que la densité cible $delta$ est atteinte.
     ]
 
     #v(1em)
-    #alertbox([*This gives the expected size of the matrix.*])
+    #alertbox([*On obtient ainsi la taille attendue de la matrice.*])
   ]
 })

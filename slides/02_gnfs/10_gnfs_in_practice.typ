@@ -31,22 +31,22 @@
   content((0.9, mid), text(fill: ink, $N$))
 
   if step >= 2 {
-    caption(4.5, [Polynomial\ selection])
+    caption(4.5, [Sélection\ polynomiale])
     connect((1.6, mid), (2.9, mid))
     fan(2.9, 4.5, 5.85, (-0.72, 0, 0.72), fill-for("polyselect"))
   }
   if step >= 3 {
-    caption(9.0, [Sieving])
+    caption(9.0, [Criblage])
     connect((5.85, mid), (6.65, mid))
     fan(6.65, 9.0, 11.25, (-1.38, -0.69, 0, 0.69, 1.38), fill-for("sieving"))
   }
   if step >= 4 {
-    caption(13.0, [Filtering])
+    caption(13.0, [Filtrage])
     arrow((11.25, mid), (12.74, mid))
     node(13.0, mid, fill-for("filtering"))
   }
   if step >= 5 {
-    caption(16.6, [Linear\ algebra])
+    caption(16.6, [Algèbre\ linéaire])
     connect((13.26, mid), (14.6, mid))
     let x = 16.6
     let offset = 0.98
@@ -57,7 +57,7 @@
     arrow((x + 0.15, mid + inner-edge), (x + 0.15, mid - inner-edge))
   }
   if step >= 6 {
-    caption(20.3, [Square\ root])
+    caption(20.3, [Racine\ carrée])
     arrow((18.6, mid), (20.04, mid))
     node(20.3, mid, fill-for("square-root"))
     arrow((20.56, mid), (22.15, mid))
@@ -65,28 +65,28 @@
   }
 })
 
-#slide(title: [GNFS in practice], repeat: 6, self => {
+#slide(title: [Le GNFS en pratique], repeat: 6, self => {
   let uncover = utils.uncover.with(self: self)
   set align(top + left)
   set text(size: 20pt)
   set math.frac(style:"horizontal")
   v(2cm)
   uncover("2-")[
-    / Polynomial selection: Choose the polynomials $f$ and $g$.
+    / Sélection polynomiale : choisir les polynômes $f$ et $g$.
   ]
   uncover("3-")[
-    / Sieving: Collect as many pairs $(a, b)$ as possible that satisfy both conditions.
-      - $a - b theta_f$ is smooth in $ZZ[X]/f$ #emoji.arrow.r.filled $F(a, b)$ is smooth in $ZZ$ *AND*
-      - $a - b theta_g$ is smooth in $ZZ[X]/g$ #emoji.arrow.r.filled $b g(a / b)$ is smooth in $ZZ$.
+    / Criblage : collecter autant de couples $(a, b)$ que possible satisfaisant les deux conditions.
+      - $a - b theta_f$ est friable dans $ZZ[X]/f$ #emoji.arrow.r.filled $F(a, b)$ est friable dans $ZZ$ *ET*
+      - $a - b theta_g$ est friable dans $ZZ[X]/g$ #emoji.arrow.r.filled $b g(a / b)$ est friable dans $ZZ$.
   ]
   uncover("4-")[
-    / Filtering: Remove unusable pairs, such as duplicates and singletons.
+    / Filtrage : éliminer les couples inutilisables, notamment les doublons et les singletons.
   ]
   uncover("5-")[
-    / Linear algebra: Find a subset of relations that produces a quadratic relation.
+    / Algèbre linéaire : trouver un sous-ensemble de relations qui donne une relation quadratique.
   ]
   uncover("6-")[
-    / Square root: Compute the prime factors.
+    / Racine carrée : calculer les facteurs premiers.
   ]
 
   v(1fr)

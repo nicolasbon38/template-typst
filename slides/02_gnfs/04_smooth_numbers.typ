@@ -1,11 +1,11 @@
 #import "../../theme/touying/theme-crx.typ": slide
 
-#slide(title: "Smooth numbers", {
+#slide(title: "Nombres friables", {
 
-  [A number $x$ is *$B$-smooth* if all its prime factors are smaller than $B$.]
+  [Un entier $x$ est *$B$-friable* si tous ses facteurs premiers sont inférieurs à $B$.]
 
   v(2em)
 
-  [*We are only interested in $x_i$ such that $Q(x_i)$ is smooth*]
+  [*On ne retient que les $x_i$ pour lesquels $Q(x_i)$ est friable*]
 
 })

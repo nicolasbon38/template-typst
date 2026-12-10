@@ -1,7 +1,7 @@
 #import "../../theme/touying/theme-crx.typ": slide
 #import "@preview/lilaq:0.6.0" as lq
 
-#slide(title: [The factoring records so far], self => {
+#slide(title: [Records de factorisation], self => {
   let records = csv("../../assets/data/records_data.csv").slice(1)
     .sorted(key: row => row.at(0))
   let dates = records.map(row => {
@@ -17,8 +17,8 @@
     #lq.diagram(
       width: 82%,
       height: 9cm,
-      xlabel: [Year],
-      ylabel: [Size in bits],
+      xlabel: [Année],
+      ylabel: [Taille en bits],
       xaxis: (format-ticks: lq.tick-format.datetime.with(format: "[year]")),
       lq.plot(dates, bits, color: self.colors.primary-dark, stroke: 2pt, mark: "o", mark-size: 6pt),
     )

@@ -2,15 +2,15 @@
 #import "../../../theme/boxes.typ": propertybox
 
 
-#slide(title: [Estimation of the best $alpha$-value],   self => {
+#slide(title: [Estimation de la meilleure valeur de $alpha$],   self => {
   [
-    Root optimization is achieved by *rotating* the pair $(f, g)$:
+    L’optimisation des racines se fait par *rotation* de la paire $(f, g)$.
     $ f_op("rot")(x) = f(x) + lambda(x) dot g(x) $
   ]
   v(2em)
 
-  propertybox([Prediction of $alpha$],
-    [We developed a model that predicts the space of possible values of $lambda$ given the predicted lognorm.
+  propertybox([Prédiction de $alpha$],
+    [Notre modèle prédit l’ensemble des valeurs possibles de $lambda$ à partir de la lognorme prédite.
   ])
 
 

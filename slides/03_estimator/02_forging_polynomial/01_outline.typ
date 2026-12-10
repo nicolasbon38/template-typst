@@ -3,15 +3,15 @@
 #import "../../../macros.typ": *
 
 
-#slide(title: [Goal of the forging process], self => {
+#slide(title: [Objectif de la construction], self => {
 
-  [We forge a pair $(fgen, ggen)$ that matches our predictions for $L$ and $alpha$.]
+  [On construit une paire $(fgen, ggen)$ qui correspond à nos prédictions pour $L$ et $alpha$.]
 
   v(2em)
 
-  alertbox([This pair *cannot be used for factorization* because the polynomials do not share a root modulo $N$.
+  alertbox([Cette paire *ne peut pas servir à la factorisation*, car les polynômes n’ont pas de racine commune modulo $N$.
     #v(1em)
-    However, its yield will be *close* to that of a genuine pair produced by polyselect for $N$.
+    Son rendement sera toutefois *proche* de celui d’une paire réelle obtenue par sélection polynomiale pour $N$.
 
   ])
 

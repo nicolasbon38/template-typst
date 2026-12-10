@@ -1,13 +1,13 @@
 #import "../../theme/touying/theme-crx.typ": slide
 #import "../../theme/boxes.typ": propertybox
 
-#slide(title: [Improvement using modular arithmetic], self => {
-  [If you find $(a, b)$ such that:]
+#slide(title: [Apport de l’arithmétique modulaire], self => {
+  [Supposons que l’on trouve $(a, b)$ tel que]
 
   $ a^2 - b^2 equiv 0 mod N $
 
-  [Then $gcd(N, a-b)$ gives a divisor of $N$ with probability $frac(1, 2)$.]
+  [Alors $gcd(N, a-b)$ donne un diviseur de $N$ avec une probabilité de $frac(1, 2)$.]
 
   v(1em)
-  propertybox("Natural algorithm", [For $Q(x) = x^2 - N$, sample random values of $x$ until $Q(x) mod N$ is a square.])
+  propertybox("Algorithme naturel", [Pour $Q(x) = x^2 - N$, tirer des valeurs de $x$ au hasard jusqu’à ce que $Q(x) mod N$ soit un carré.])
 })

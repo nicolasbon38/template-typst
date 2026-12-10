@@ -5,13 +5,13 @@
 
 #slide(title: [], self => {
 
-  propertybox([General formula for complexity], [
+  propertybox([Formule générale de la complexité], [
     $L_(N)[alpha, c] = exp(c dot (log N)^alpha dot (log log N)^(1-alpha))$
   ])
 
-  alertbox([Breakthrough by AI (Google): upper bounds $alpha=1/3, c=40$])
+  alertbox([Avancée obtenue avec l’IA (Google) : bornes supérieures $alpha=1/3, c=40$])
 
   v(1em)
 
-  [This bound is theoretical. In practice, the estimated nondeterministic running time of GNFS corresponds to $ alpha=1/3, c=root(3, 64/9) approx 1.923 $.]
+  [Cette borne est théorique. En pratique, le temps d’exécution non déterministe estimé du GNFS correspond à $ alpha=1/3, c=root(3, 64/9) approx 1.923 $.]
 })

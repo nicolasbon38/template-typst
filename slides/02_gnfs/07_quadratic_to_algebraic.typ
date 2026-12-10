@@ -2,10 +2,10 @@
 #import "@preview/touying:0.7.4": *
 
 
-#slide(title: "Quadratic to Algebraic", self=> {
+#slide(title: "Du quadratique à l’algébrique", self=> {
   set math.frac(style:"horizontal")
 
-  [Let $f in ZZ[X]$ be a polynomial of degree $d$ with an algebraic root $theta$.]
+  [Soit $f in ZZ[X]$ un polynôme de degré $d$ de racine algébrique $theta$.]
 
   $
     ZZ[theta] tilde.equiv ZZ[X]/f
@@ -13,7 +13,7 @@
 
   v(2em)
 
-  uncover("2-")[A root $m$ of $f$ modulo $N$ defines the following ring homomorphism.]
+  uncover("2-")[Une racine $m$ de $f$ modulo $N$ définit le morphisme d’anneaux suivant.]
 
   uncover("2-")[$
     phi &: ZZ[theta] -> ZZ_N\

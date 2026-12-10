@@ -1,7 +1,7 @@
 #import "../../../theme/touying/theme-crx.typ": slide
 #import "@preview/cetz:0.5.3"
 
-#slide(title: [Estimating the best lognorm with extreme value theory], self => {
+#slide(title: [Meilleure lognorme et théorie des valeurs extrêmes], self => {
   let axis-color = self.colors.primary-dark
   let tail-color = self.colors.primary
   let bin-width = 0.1
@@ -54,14 +54,14 @@
       line((0, y(count)), (-0.12, y(count)), stroke: 0.6pt + axis-color)
       content((-0.25, y(count)), str(count), anchor: "east")
     }
-    content((x(67.75), -1.02), [Optimized lognorm])
-    content((-2, y(1500)), [Count], angle: 90deg)
+    content((x(67.75), -1.02), [Lognorme optimisée])
+    content((-2, y(1500)), [Effectif], angle: 90deg)
 
     line(
       (x(cutoff), 0), (x(cutoff), y(1800)),
       stroke: (paint: axis-color, thickness: 1pt, dash: "dashed"),
     )
-    content((x(cutoff) - 0.2, y(1900)), [*Lowest 10%*], anchor: "east")
+    content((x(cutoff) - 0.2, y(1900)), [*10 % inférieurs*], anchor: "east")
   })
 
   set text(size: 16pt)
@@ -69,8 +69,11 @@
     columns: (3fr, 2fr),
     column-gutter: 1em,
     align: center + horizon,
-    stack(spacing: 0.35em, chart, text(size: 12pt)[Illustrative distribution]),
-    [The left tail of any distribution can be approximated by a *generalized Pareto distribution* $ G_{gamma, sigma}(x) = 1 - (1 + gamma x/sigma)^(-1 / sigma) $. We fit this distribution to experimental data and predict the minimum for a sample of the expected size.]
+    stack(spacing: 0.35em, chart, text(size: 12pt)[Distribution illustrative]),
+    [On peut approcher la queue gauche de toute distribution par une *loi de Pareto généralisée*.
+      $ G_{gamma, sigma}(x) = 1 - (1 + gamma x/sigma)^(-1 / sigma) $
+      On ajuste cette loi aux données expérimentales pour prédire le minimum d’un échantillon de la taille attendue.
+    ]
 
   )
 })

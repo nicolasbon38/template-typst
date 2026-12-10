@@ -3,7 +3,7 @@
 
 #slide(self=> {
 
-  propertybox([*Observation*], [In the prime decomposition of $x^2$, all the exponents are *even*: $ x^2 = product_i p_i^(bold(2)e_i) $])
+  propertybox([*Observation*], [Dans la décomposition en facteurs premiers de $x^2$, tous les exposants sont *pairs* : $ x^2 = product_i p_i^(bold(2)e_i) $])
 
   let primes = (2, 3, 5, 7)
 
@@ -17,6 +17,6 @@
       $Q(x_#i)$, ..primes.map(p => $e_(#i, #p)$), $dots$,
     )).flatten(),
     [], ..range(4).map(i => emoji.arrow.b.filled), [],
-    $product -> sum$, ..range(4).map(i => $0 mod 2$), [$dots$],
+    $"produit" -> "somme"$, ..range(4).map(i => $0 mod 2$), [$dots$],
   )
 })
