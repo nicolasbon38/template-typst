@@ -4,13 +4,14 @@
 
 
 #show: crx-theme.with(
+  lang:"en",
   config-info(
-      title: [Decomposition of Large Look-Up Tables for Fast Homomorphic Evaluation],
+      title: [Title],
       subtitle: [],
-      author: [Sonia Belaïd, *Nicolas Bon*, Matthieu Rivain],
-      date: [October 14, 2026],
-      institution: [*CryptoExperts*],
-      extra: (venue: [CHES 2026, Antalya, Turkey],)
+      author: [Author],
+      date: [Date],
+      institution: [*Institution*],
+      extra: (venue: [extra stuff like venue],)
   )
 )
 
