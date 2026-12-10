@@ -100,6 +100,7 @@
 
     context {
       let current-heading = utils.current-heading(level: level)
+      let suffix = if text.lang == "fr" { "\u{202f}:" } else { ":" }
 
       align(left + horizon)[
         #if level == 2 [
@@ -114,7 +115,7 @@
             size: 34pt,
             weight: "bold",
             fill: self.colors.primary,
-            [#label #utils.display-current-heading-number(level: level):],
+            [#label #utils.display-current-heading-number(level: level)#suffix],
           )
 
           #v(8mm)
@@ -142,17 +143,21 @@
 
 
 
-#let new-section-slide = divider-slide.with(1, "Part")
+#let new-section-slide = divider-slide.with(
+  1,
+  context if text.lang == "fr" { "Partie" } else { "Part" },
+)
 #let new-subsection-slide = divider-slide.with(2, "Section")
 
 
 // Registration of the theme with some defaults to be applied to all slides
 #let crx-theme(
+    lang: "en",
     ..args,
     body
 ) = {
 
-  set text(font: "STIX Two Text", size: 23pt, fill: primary-dark)
+  set text(lang: lang, font: "STIX Two Text", size: 23pt, fill: primary-dark)
   set align(center + horizon)
   // Touying hides the source headings, but Typst still needs a numbering
   // pattern for the heading counter to advance.
