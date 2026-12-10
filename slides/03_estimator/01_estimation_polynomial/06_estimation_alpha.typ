@@ -10,7 +10,7 @@
   v(2em)
 
   propertybox([Prediction of $alpha$],
-    [We developed a model that predict the space of possible $lambda$ with respect to the predicted lognorm.
+    [We developed a model that predicts the space of possible values of $lambda$ given the predicted lognorm.
   ])
 
 

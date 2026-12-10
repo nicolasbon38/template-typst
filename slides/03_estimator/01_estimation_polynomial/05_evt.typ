@@ -1,7 +1,7 @@
 #import "../../../theme/touying/theme-crx.typ": slide
 #import "@preview/cetz:0.5.3"
 
-#slide(title: [Estimation of the best lognorm with Extreme Value Theory], self => {
+#slide(title: [Estimating the best lognorm with extreme value theory], self => {
   let axis-color = self.colors.primary-dark
   let tail-color = self.colors.primary
   let bin-width = 0.1
@@ -70,7 +70,7 @@
     column-gutter: 1em,
     align: center + horizon,
     stack(spacing: 0.35em, chart, text(size: 12pt)[Illustrative distribution]),
-    [The left hand tail of any distribution can be approximate by a *Generalized Pareto Distribution*: $ G_{gamma, sigma}(x) = 1 - (1 + gamma x/sigma)^(-1 / sigma) $. We fit it with experimental data and predict the minimum of a sample of the expected size.]
+    [The left tail of any distribution can be approximated by a *generalized Pareto distribution* $ G_{gamma, sigma}(x) = 1 - (1 + gamma x/sigma)^(-1 / sigma) $. We fit this distribution to experimental data and predict the minimum for a sample of the expected size.]
 
   )
 })

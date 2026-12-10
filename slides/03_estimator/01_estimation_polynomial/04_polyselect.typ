@@ -9,13 +9,13 @@
   [Given $N$, a degree $d$ and a search space $[a_d^{(min)}, a_d^{(max)}]$:]
   parbreak()
   uncover("2-")[
-    / Candidate generation: Go through all $a_d$ and generate candidate polynomials,
+    / Candidate generation: Generate candidate polynomials for each value of $a_d$.
   ]
   uncover("3-")[
-    / Size optimization: Refine each candidate to improve their lognorm (*Cheap*),
+    / Size optimization: Refine each candidate to improve its lognorm (*cheap*).
   ]
   uncover("4-")[
-    / Root optimization: Refine *the most promising* candidates to improve their root property (*Expensive*)
+    / Root optimization: Refine *the most promising* candidates to improve their root properties (*expensive*).
   ]
 
   set align(center)

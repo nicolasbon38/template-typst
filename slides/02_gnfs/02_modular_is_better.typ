@@ -6,8 +6,8 @@
 
   $ a^2 - b^2 equiv 0 mod N $
 
-  [Then with probability $frac(1, 2)$, $gcd(n, a-b)$ outputs a divisor of $N$.]
+  [Then $gcd(N, a-b)$ gives a divisor of $N$ with probability $frac(1, 2)$.]
 
   v(1em)
-  propertybox("Natural algorithm", [for $Q(x) = x^2 - N$, sample random $x$ until $Q(x) mod N$ is a square.])
+  propertybox("Natural algorithm", [For $Q(x) = x^2 - N$, sample random values of $x$ until $Q(x) mod N$ is a square.])
 })

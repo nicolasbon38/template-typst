@@ -16,6 +16,7 @@
 #title-slide()
 
 #include "slides/01_intro/01_records_so_far.typ"
+#include "slides/01_intro/02_cado-nfs.typ"
 
 = From Fermat to Lenstra: the Number Field Sieve (NFS)
 
@@ -36,12 +37,7 @@
 
 = RSA Estimator: a tool and a methodology to estimate the cost of factoring
 
-// Ici le plan d'attaque
-// - planifier le meilleur polynome
-// - forger un polynome
-// - crible (facile)
-// - filtrage (w/ shrinking factor)
-
+#include "slides/03_estimator/00_workflow.typ"
 
 == Estimating the properties of a good polynomial pair
 #include "slides/03_estimator/01_estimation_polynomial/01_polynomial_quality.typ"
@@ -57,9 +53,15 @@
 #include "slides/03_estimator/02_forging_polynomial/02_algorithm.typ"
 
 
-== Run a reduced sieving with our artificial pair
+== Running a reduced sieve with our artificial pair
 
 #include "slides/03_estimator/03_sieving/01_latice_sieving.typ"
 #include "slides/03_estimator/03_sieving/02_reduced_sieving.typ"
 
+== Generating artificial relations and estimating the cost of linear algebra
+
+#include "slides/03_estimator/04_filtering/01_fake_rels.typ"
+#include "slides/03_estimator/04_filtering/02_filtering_and_matrix.typ"
+#include "slides/03_estimator/04_filtering/03_overview_linear_algebra.typ"
+#include "slides/03_estimator/04_filtering/04_bench_linalg.typ"
 = Experimental Results

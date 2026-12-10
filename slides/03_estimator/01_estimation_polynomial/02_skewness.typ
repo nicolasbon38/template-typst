@@ -42,7 +42,7 @@
     )
     #v(0.7em)
 
-    If high powers of $b$ dominate (i.e. low-degree coeffs of $f$), a shorter $b$ range can keep
+    If high powers of $b$ dominate (from the low-degree coefficients of $f$), a narrower $b$ range can keep
     $abs(F(a,b))$ smaller. Widening the $a$ range keeps the area fixed.
   ]
 })

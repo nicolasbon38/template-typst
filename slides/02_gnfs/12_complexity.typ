@@ -3,7 +3,7 @@
 
 
 
-#slide(title: [A word on Complexity], self => {
+#slide(title: [], self => {
 
   propertybox([General formula for complexity], [
     $L_(N)[alpha, c] = exp(c dot (log N)^alpha dot (log log N)^(1-alpha))$
@@ -13,5 +13,5 @@
 
   v(1em)
 
-  [However, this is very theoretical. In practice, GNFS is estimated to run in time $alpha=1/3, c=root(3, 64/9) approx 1.923$ (but not deterministically).]
+  [This bound is theoretical. In practice, the estimated nondeterministic running time of GNFS corresponds to $ alpha=1/3, c=root(3, 64/9) approx 1.923 $.]
 })

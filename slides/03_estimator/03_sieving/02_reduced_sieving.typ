@@ -6,15 +6,15 @@
 
   propertybox([Algorithm], [
     #set align(left)
-    We run the sieving algorithm on a subset of special-$q$ and measure:
-    - The average yield per special-$q$,
-    - The average sieving time per special-$q$
+    We run the sieving algorithm on a subset of special-$q$ values and measure the following.
+    - Average yield per special-$q$
+    - Average sieving time per special-$q$
   ])
 
   v(2em)
 
   alertbox([
-    *A simple proportionality gives the expected sieving time*
+    *Scaling proportionally gives the expected sieving time.*
   ])
 
 })
