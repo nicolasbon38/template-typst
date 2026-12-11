@@ -43,7 +43,7 @@
 == Estimation des propriétés d’une bonne paire de polynômes
 #include "slides/03_estimator/01_estimation_polynomial/01_polynomial_quality.typ"
 #include "slides/03_estimator/01_estimation_polynomial/02_skewness.typ"
-#include "slides/03_estimator/01_estimation_polynomial/03_skewness_and_lognorm.typ"
+// #include "slides/03_estimator/01_estimation_polynomial/03_skewness_and_lognorm.typ"
 #include "slides/03_estimator/01_estimation_polynomial/04_polyselect.typ"
 #include "slides/03_estimator/01_estimation_polynomial/05_evt.typ"
 #include "slides/03_estimator/01_estimation_polynomial/06_estimation_alpha.typ"
@@ -51,7 +51,7 @@
 == Construction d’une paire de polynômes
 
 #include "slides/03_estimator/02_forging_polynomial/01_outline.typ"
-#include "slides/03_estimator/02_forging_polynomial/02_algorithm.typ"
+// #include "slides/03_estimator/02_forging_polynomial/02_algorithm.typ"
 
 
 == Criblage réduit sur la paire artificielle
