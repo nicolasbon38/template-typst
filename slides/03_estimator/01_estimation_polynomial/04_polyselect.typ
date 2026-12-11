@@ -6,7 +6,7 @@
 #slide(title: [Étapes de la sélection polynomiale], repeat: 5, self => {
   let uncover = utils.uncover.with(self: self)
   set align(left)
-  [Pour $N$, un degré $d$ et un intervalle de recherche $[a_d^{(min)}, a_d^{(max)}]$:]
+  [Given $N$, a degree $d$ and a search space $[a_d^((min)), a_d^((max))]$:]
   parbreak()
   uncover("2-")[
     / Génération des candidats : produire des polynômes candidats pour chaque valeur de $a_d$.

@@ -12,7 +12,7 @@
    - Pour tester la friabilité d’un idéal #emoji.arrow.r.filled on utilise sa *norme*.
   ]
   uncover("3-")[
-   - En pratique, on utilise un *second* polynôme $g$ de degré 1 pour l’autre côté.
+    - In practice, we use a *second* polynomial $g$ of degree 1 for the other side. $f$ and $g$ should share a root $m$ modulo $N$.
   ]
   set align(center)
   uncover("4-")[

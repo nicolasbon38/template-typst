@@ -6,5 +6,5 @@
 
   v(2em)
 
-  questionbox([Si l’on collecte un grand ensemble $\{Q(x_i)\}$, comment trouver un sous-ensemble $cal(S)$ tel que $product_(x_i in cal(S)) Q(x_i) mod n$ soit un carré ?])
+  questionbox([If we collect a large set $\{Q(x_i)\}$, how do we find a subset $cal(S)$ such that $product_(x_i in cal(S)) Q(x_i) mod N$ is a square?])
 })
