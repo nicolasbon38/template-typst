@@ -12,7 +12,7 @@
    - To test an ideal for smoothness #emoji.arrow.r.filled use its *norm*.
   ]
   uncover("3-")[
-   - In practice, we use a *second* polynomial $g$ of degree 1 for the other side.
+    - In practice, we use a *second* polynomial $g$ of degree 1 for the other side. $f$ and $g$ should share a root $m$ modulo $N$.
   ]
   set align(center)
   uncover("4-")[

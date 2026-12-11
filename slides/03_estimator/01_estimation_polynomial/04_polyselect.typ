@@ -6,7 +6,7 @@
 #slide(title: [Polyselect outline], repeat: 5, self => {
   let uncover = utils.uncover.with(self: self)
   set align(left)
-  [Given $N$, a degree $d$ and a search space $[a_d^{(min)}, a_d^{(max)}]$:]
+  [Given $N$, a degree $d$ and a search space $[a_d^((min)), a_d^((max))]$:]
   parbreak()
   uncover("2-")[
     / Candidate generation: Generate candidate polynomials for each value of $a_d$.

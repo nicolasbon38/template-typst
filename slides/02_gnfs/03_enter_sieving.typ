@@ -6,5 +6,5 @@
 
   v(2em)
 
-  questionbox([If we collect a large set $\{Q(x_i)\}$, how do we find a subset $cal(S)$ such that $product_(x_i in cal(S)) Q(x_i) mod n$ is a square?])
+  questionbox([If we collect a large set $\{Q(x_i)\}$, how do we find a subset $cal(S)$ such that $product_(x_i in cal(S)) Q(x_i) mod N$ is a square?])
 })
