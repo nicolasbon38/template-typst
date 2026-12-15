@@ -31,7 +31,7 @@
 
 
   let callout = alternatives(start: 4)[
-    #propertybox([On peut *combiner* les lignes!], [$ 46 times 47 times 49 times 51 = 2^10 times 3^4 times 5^4 times 7^2 = (2^5 times 3^2 times 5^2 times 7) ^2$])
+    #propertybox([On peut *combiner* les lignes!], [$ Q(46) times Q(47) times Q(49) times Q(51) = 2^10 times 3^4 times 5^4 times 7^2 = (2^5 times 3^2 times 5^2 times 7) ^2$])
   ][
 
     #questionbox([Comment trouver les lignes qui donnent un carré une fois combinée?])

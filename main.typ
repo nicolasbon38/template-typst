@@ -33,7 +33,6 @@
 #include "slides/02_gnfs/08_quadratic_to_algebraic.typ"
 #include "slides/02_gnfs/11_gnfs_in_practice.typ"
 #include "slides/02_gnfs/12_gnfs_cost_and_parallelism.typ"
-#include "slides/02_gnfs/13_complexity.typ"
 
 = RSA Estimator : une méthode et un outil pour estimer le coût de la factorisation
 
