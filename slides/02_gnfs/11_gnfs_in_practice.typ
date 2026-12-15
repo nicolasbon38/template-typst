@@ -71,24 +71,25 @@
   set text(size: 20pt)
   set math.frac(style:"horizontal")
   v(2cm)
-  uncover("2-")[
-    / Sélection polynomiale : choisir les polynômes $f$ et $g$.
-  ]
-  uncover("3-")[
-    / Criblage : collecter autant de couples $(a, b)$ que possible satisfaisant les deux conditions.
-      - $a - b theta_f$ est friable dans $ZZ[X]/f$ #emoji.arrow.r.filled $F(a, b)$ est friable dans $ZZ$ *ET*
-      - $a - b theta_g$ est friable dans $ZZ[X]/g$ #emoji.arrow.r.filled $b g(a / b)$ est friable dans $ZZ$.
-  ]
-  uncover("4-")[
-    / Filtrage : éliminer les couples inutilisables, notamment les doublons et les singletons.
-  ]
-  uncover("5-")[
-    / Algèbre linéaire : trouver un sous-ensemble de relations qui donne une relation quadratique.
-  ]
-  uncover("6-")[
-    / Racine carrée : calculer les facteurs premiers.
-  ]
-
+  v(1fr)
+  pad(x: 7mm, stack(
+    spacing: 0.6em,
+    uncover("2-")[
+      / Sélection polynomiale : choisir les polynômes $f$ et $g$.
+    ],
+    uncover("3-")[
+      / Criblage : collecter autant de $x$ tels que $f(x)$ ET $g(x)$ sont friables en même temps.
+    ],
+    uncover("4-")[
+      / Filtrage : éliminer les relations inutilisables, notamment les doublons et les singletons.
+    ],
+    uncover("5-")[
+      / Algèbre linéaire : trouver un sous-ensemble de relations qui donnent un carré des deux côtés.
+    ],
+    uncover("6-")[
+      / Racine carrée : calculer les facteurs premiers.
+    ],
+  ))
   v(1fr)
   align(center, gnfs-pipeline(self.subslide))
   v(0.5cm)

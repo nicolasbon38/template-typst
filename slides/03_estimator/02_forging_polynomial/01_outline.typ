@@ -5,9 +5,9 @@
 
 #slide(title: [Objectif de la construction], self => {
 
-  [On construit une paire $(fgen, ggen)$ qui correspond à nos prédictions pour $L$ et $alpha$.]
+  align(left)[On construit une paire $(fgen, ggen)$ dont la taille et la propriété de racines correspond à nos prédictions]
 
-  v(2em)
+  v(1em)
 
   alertbox([Cette paire *ne peut pas servir à la factorisation*, car les polynômes n’ont pas de racine commune modulo $N$.
     #v(1em)

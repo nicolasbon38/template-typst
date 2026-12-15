@@ -84,6 +84,24 @@
 )
 
 
+#let outline-slide(
+  title: context if text.lang == "fr" { [Plan] } else { [Outline] },
+  depth: 1,
+) = slide-normal(title: title, self => {
+  block(
+    width: 82%,
+    align(left, components.custom-progressive-outline(
+      level: none,
+      depth: depth,
+      numbered: (true,),
+      short-heading: false,
+      indent: (0em, 1em),
+      vspace: (0.65em, 0.3em),
+    )),
+  )
+})
+
+
 #let divider-slide(level, label, body) = touying-slide-wrapper(self => {
   self = utils.merge-dicts(
     self,

@@ -2,13 +2,11 @@
 #import "../../../theme/boxes.typ": alertbox
 
 
-#slide(title: [Estimation du coût de l’algèbre linéaire], self => {
+#slide(title: [Limites de ce modèle], self => {
   block(width: 86%)[
     #set text(size: 21pt)
     #v(0.85em)
     #align(left)[
-      *Limites du modèle*
-
       #set list(spacing: 0.35em)
       - La matrice ne tient pas en mémoire vive. Ses blocs sont donc répartis sur les nœuds de calcul.
       - Il faut reconstituer les résultats à chaque itération.

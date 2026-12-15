@@ -6,22 +6,20 @@
 #slide(title: [Étapes de la sélection polynomiale], repeat: 5, self => {
   let uncover = utils.uncover.with(self: self)
   set align(left)
-  [Given $N$, a degree $d$ and a search space $[a_d^((min)), a_d^((max))]$:]
-  parbreak()
   uncover("2-")[
-    / Génération des candidats : produire des polynômes candidats pour chaque valeur de $a_d$.
+    / Génération des candidats : produire énormément de polynômes candidats.
   ]
   uncover("3-")[
-    / Optimisation de la taille : améliorer la lognorme de chaque candidat (*peu coûteuse*).
+    / Optimisation de la taille : améliorer la taille de chaque candidat (*peu coûteux*).
   ]
   uncover("4-")[
-    / Optimisation des racines : améliorer les propriétés des candidats *les plus prometteurs* (*coûteuse*).
+    / Optimisation des racines : améliorer les propriétés de racines des candidats *les plus prometteurs* (*coûteux*).
   ]
 
   set align(center)
 
   uncover("5-")[
-    #propertybox([Stratégie d’estimation], [L’estimateur génère un *sous-ensemble* de polynômes optimisés en taille et utilise des méthodes statistiques pour prédire la meilleure lognorme et la meilleure valeur de $alpha$ qu’aurait données une exécution complète.])
+    #propertybox([Stratégie d’estimation], [L’estimateur génère un petit nombre de polynômes optimisés en taille et utilise des méthodes statistiques pour prédire les propriétés qu’aurait données une exécution complète.])
   ]
 
 

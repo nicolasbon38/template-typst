@@ -1,7 +1,7 @@
 #import "../../../theme/touying/theme-crx.typ": slide
 #import "@preview/cetz:0.5.3"
 
-#slide(title: [Meilleure lognorme et théorie des valeurs extrêmes], self => {
+#slide(title: [Théorie des valeurs extrêmes], self => {
   let axis-color = self.colors.primary-dark
   let tail-color = self.colors.primary
   let bin-width = 0.1
@@ -71,7 +71,6 @@
     align: center + horizon,
     stack(spacing: 0.35em, chart, text(size: 12pt)[Distribution illustrative]),
     [On peut approcher la queue gauche de toute distribution par une *loi de Pareto généralisée*.
-      $ G_{gamma, sigma}(x) = 1 - (1 + gamma x/sigma)^(-1 / sigma) $
       On ajuste cette loi aux données expérimentales pour prédire le minimum d’un échantillon de la taille attendue.
     ]
 

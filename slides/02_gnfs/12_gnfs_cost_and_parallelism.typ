@@ -1,6 +1,6 @@
 #import "../../theme/touying/theme-crx.typ": slide
 #import "@preview/touying:0.7.4": utils
-#import "10_gnfs_in_practice.typ": gnfs-pipeline
+#import "11_gnfs_in_practice.typ": gnfs-pipeline
 
 #slide(title: [Quelles sont les étapes difficiles ?], repeat: 7, self => {
   let uncover = utils.uncover.with(self: self)

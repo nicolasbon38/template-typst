@@ -8,5 +8,5 @@
 
   v(2em)
 
-  [Projet développé en grande partie au LORIA (Nancy, France)]
+  [Projet développé en grande partie au LORIA (Nancy, \u{1f1eb}\u{1f1f7})]
 })

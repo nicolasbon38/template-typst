@@ -17,6 +17,6 @@
       $Q(x_#i)$, ..primes.map(p => $e_(#i, #p)$), $dots$,
     )).flatten(),
     [], ..range(4).map(i => emoji.arrow.b.filled), [],
-    $"produit" -> "somme"$, ..range(4).map(i => $0 mod 2$), [$dots$],
+    $product -> sum$, ..range(4).map(i => $0 mod 2$), [$dots$],
   )
 })
