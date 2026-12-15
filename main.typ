@@ -65,3 +65,7 @@
 #include "slides/03_estimator/04_filtering/03_overview_linear_algebra.typ"
 #include "slides/03_estimator/04_filtering/04_bench_linalg.typ"
 = Experimental Results
+
+#include "slides/04_experimental_results/01_records_reproduction/01_240_and_250.typ"
+#include "slides/04_experimental_results/01_records_reproduction/02_260_and_270.typ"
+#include "slides/04_experimental_results/02_prospective/prospective.typ"
