@@ -4,8 +4,10 @@
 
 
 #slide(title: [L'astuce des carrés], repeat: 3, self => {
-  let (uncover, only, alternatives) = utils.methods(self)
+  let (uncover, alternatives) = utils.methods(self)
 
+  set align(top + center)
+  v(2cm)
   questionbox([Quelle est la factorisation de 8051 ?])
 
   uncover("2-")[$ 8051 &= 8100 - 49\
