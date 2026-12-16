@@ -18,9 +18,9 @@
       text(fill: white)[*Estimation*],
       text(fill: white)[*Coût (années-CPU)*],
     ),
-    [Théorique, optimiste], [557 000],
-    [Théorique, conservatrice], [30 300],
+    [Théorique, optimiste], [$557 times 10^3$],
+    [Théorique, conservatrice], [$30 times 10^3$],
     text(fill: highlight, weight: "bold")[RSA-Estimator],
-    text(fill: highlight, weight: "bold")[492 857],
+    text(fill: highlight, weight: "bold")[$493 times 10^3$],
   ))
 })
