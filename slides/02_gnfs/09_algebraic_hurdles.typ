@@ -17,7 +17,7 @@
   set align(center)
   uncover("4-")[
     #alertbox([In practice, we sieve pairs $(a, b) in ZZ^2$ and check both conditions.
-      - $a-b theta_0$ is smooth in $ZZ[theta_0]$ #emoji.arrow.r.filled $b g(a/b)$ is smooth in $ZZ$
+      - $a-b theta_0$ is smooth in $ZZ[theta_0]$ #emoji.arrow.r.filled $G(a, b)$ is smooth in $ZZ$
       - $a-b theta_1$ is smooth in $ZZ[theta_1]$ #emoji.arrow.r.filled $F(a,b)$ is smooth in $ZZ$
     ])
   #text(weight:"light")[$F(x, y) = y^d f(x/y)$ is the *_homogenization_* of $f$.]
